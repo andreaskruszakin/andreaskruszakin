@@ -11,4 +11,4 @@ I'm Andreas, right now I'm a **Senior Product Design Engineer** at [Cal.com](htt
 
 #### Stack
 
-TypeScript, React, Next.js, Convex, Emotion, Framer Motion, GSAP, WebGL, Sanity, Vercel. T3 Code running parallel agents from Cursor and Claude Code for the rest.
+TypeScript, React, Next.js, Convex, Emotion, Framer Motion, GSAP, WebGL, Sanity, Vercel. T3 Code running god tier parallel agents from Grok Build, Codex and Claude Code for the rest.
