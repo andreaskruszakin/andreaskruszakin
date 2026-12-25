@@ -12,10 +12,3 @@ I'm Andreas, right now I'm a **Senior Product Design Engineer** at [Cal.com](htt
 #### Stack
 
 TypeScript, React, Next.js, Convex, Emotion, Framer Motion, GSAP, WebGL, Sanity, Vercel. T3 Code running parallel agents from Cursor and Claude Code for the rest.
-
-#### Elsewhere
-
-- Portfolio: [andreas.vision](https://andreas.vision)
-- X: [@andreaskruszaki](https://x.com/andreaskruszaki)
-- LinkedIn: [andreaskruszakin](https://www.linkedin.com/in/andreaskruszakin/)
-- Writing: [Medium](https://medium.com/@andreaskruszakin)
