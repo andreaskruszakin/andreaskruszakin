@@ -1,6 +1,6 @@
 ### A builder with a vision.
 
-I'm Andreas, right now I'm a **Senior Product Design Engineer** at [Cal.com](https://cal.com), working on [coss ui](https://coss.com/ui), accessibility, and the production UI that sits on top of them. Based in Europe.
+I'm Andreas, right now I'm a **Senior Product Design Engineer** at [Cal.com](https://cal.com), working on [coss ui](https://coss.com/ui), accessibility, and the production UI that sits on top of them.
 
 #### What I build
 
