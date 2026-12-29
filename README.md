@@ -5,7 +5,7 @@ I'm Andreas, right now I'm a **Senior Product Design Engineer** at [Cal.com](htt
 #### What I build
 
 - **[Bonker](https://usebonker.dev).** A browser tester for AI agents that runs the Playwright tests you already have, 2.4 times faster and 30% more resource and token effecient that Playwright.
-- **[Everytake](https://everytake.dev).** A canvas board beside your dev server that keeps every version of a screen your coding agent makes, live and built from your own React components, so you compare them side by side and pick the one that ships.
+- **[Everytake](https://everytake.dev).** Everytake is a canvas board that keeps every version your agent makes, with your prompts and intentions, so you know why you started and where you're going.
 - **Cheval.** My design system. Tokens, a light and a dark theme, icons, components and motion, and every project I start pulls from it.
 - **Awwarding Winning Sites and products for founders.** Build for early-stage teams, helping them revamp growth metrics and product experience.
 
